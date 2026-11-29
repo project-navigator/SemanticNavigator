@@ -1,0 +1,2263 @@
+{
+  "humanizerCommit": "4574b93883bf48e3f0f3bca73297054537317ab2",
+  "datasetSHA256": "78be46a4f677a7659f89a1cad0bc9c2d3c33f91acdd7a825dd8b5dc90b2e8a81",
+  "engineSHA256": "042de3709b906a87b8ee029dc362e06e7c31351f5a15abd63abae425213b396d",
+  "model": "intfloat/multilingual-e5-small",
+  "experiment": "RRF",
+  "corpora": {
+    "small": {
+      "queries": 24,
+      "Hit@1": 0.9166666666666666,
+      "Hit@3": 0.9583333333333334,
+      "Hit@5": 0.9583333333333334,
+      "Hit@10": 1.0,
+      "Recall@1": 0.9166666666666666,
+      "Recall@3": 0.9583333333333334,
+      "Recall@5": 0.9583333333333334,
+      "Recall@10": 1.0,
+      "MRR@10": 0.9444444444444443,
+      "p50Ms": 15.953082998748869,
+      "p95Ms": 467.29241700086277,
+      "files": 1,
+      "chunks": 12,
+      "indexMs": 3828.2192499900702,
+      "sourceSHA256": "66ee9951cdb4be6575dd9e4e77730dd132a012b7235063fb83ed1be9245c78cd",
+      "indexBytes": 263496
+    },
+    "medium": {
+      "queries": 76,
+      "Hit@1": 0.2236842105263158,
+      "Hit@3": 0.34210526315789475,
+      "Hit@5": 0.3684210526315789,
+      "Hit@10": 0.4342105263157895,
+      "Recall@1": 0.2236842105263158,
+      "Recall@3": 0.34210526315789475,
+      "Recall@5": 0.3684210526315789,
+      "Recall@10": 0.4342105263157895,
+      "MRR@10": 0.2881892230576441,
+      "p50Ms": 27.610250006546266,
+      "p95Ms": 105.6227079970995,
+      "files": 74,
+      "chunks": 696,
+      "indexMs": 25315.701749990694,
+      "sourceSHA256": "a300e22ff767d8c61cc29fc5e483f484267633c3bd7792787eef140ed0527872",
+      "indexBytes": 7959496
+    }
+  },
+  "results": [
+    {
+      "id": "ru001",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "проверить срок действия токена и наличие в списке разрешённых",
+      "relevant": [
+        "ShopService.cs#ValidateToken@11"
+      ],
+      "ranked": [
+        "ShopService.cs#ValidateToken@11",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#HashPassword@16-21"
+      ],
+      "latencyMs": 1363.32591700193
+    },
+    {
+      "id": "ru002",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Почему доступ отозван, хотя токен ещё не просрочен?",
+      "relevant": [
+        "ShopService.cs#ValidateToken@11"
+      ],
+      "ranked": [
+        "ShopService.cs#ValidateToken@11",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#FindOrdersByDate@50-54"
+      ],
+      "latencyMs": 33.82295899791643
+    },
+    {
+      "id": "ru003",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "хеширование пароля с солью",
+      "relevant": [
+        "ShopService.cs#HashPassword@17"
+      ],
+      "ranked": [
+        "ShopService.cs#HashPassword@17",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#FindOrdersByDate@50-54"
+      ],
+      "latencyMs": 394.5634169940604
+    },
+    {
+      "id": "ru004",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Как получить hex-строку из пароля через сто тысяч итераций?",
+      "relevant": [
+        "ShopService.cs#HashPassword@17"
+      ],
+      "ranked": [
+        "ShopService.cs#HashPassword@17",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 78.45829200232401
+    },
+    {
+      "id": "ru005",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "посчитать стоимость счёта со скидкой",
+      "relevant": [
+        "ShopService.cs#CalculateInvoiceTotal@24"
+      ],
+      "ranked": [
+        "ShopService.cs#CalculateInvoiceTotal@24",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#HashPassword@16-21"
+      ],
+      "latencyMs": 467.29241700086277
+    },
+    {
+      "id": "ru006",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Где отклоняют скидку больше ста процентов?",
+      "relevant": [
+        "ShopService.cs#CalculateInvoiceTotal@24"
+      ],
+      "ranked": [
+        "ShopService.cs#CalculateInvoiceTotal@24",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ValidateUpload@92-97"
+      ],
+      "latencyMs": 41.414874998736195
+    },
+    {
+      "id": "ru007",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "перевести рубли в другую валюту",
+      "relevant": [
+        "ShopService.cs#ConvertCurrency@32"
+      ],
+      "ranked": [
+        "ShopService.cs#ConvertCurrency@32",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#RetryAsync@77-90"
+      ],
+      "latencyMs": 13.666750004631467
+    },
+    {
+      "id": "ru008",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Где рубли делят на курс и округляют до копеек?",
+      "relevant": [
+        "ShopService.cs#ConvertCurrency@32"
+      ],
+      "ranked": [
+        "ShopService.cs#ConvertCurrency@32",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ValidateToken@10-14"
+      ],
+      "latencyMs": 36.26737499143928
+    },
+    {
+      "id": "ru009",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "зарезервировать товар на складе если его хватает",
+      "relevant": [
+        "ShopService.cs#ReserveStock@39"
+      ],
+      "ranked": [
+        "ShopService.cs#ReserveStock@39",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#CalculateInvoiceTotal@23-29"
+      ],
+      "latencyMs": 362.56412501097657
+    },
+    {
+      "id": "ru010",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Как защитить остаток товара от двух одновременных заказов?",
+      "relevant": [
+        "ShopService.cs#ReserveStock@39"
+      ],
+      "ranked": [
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ReserveStock@39",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 15.953082998748869
+    },
+    {
+      "id": "ru011",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "найти заказы за период между датами",
+      "relevant": [
+        "ShopService.cs#FindOrdersByDate@51"
+      ],
+      "ranked": [
+        "ShopService.cs#FindOrdersByDate@51",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 10.730916997999884
+    },
+    {
+      "id": "ru012",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Войдёт ли в выборку заказ, созданный ровно на правой границе периода?",
+      "relevant": [
+        "ShopService.cs#FindOrdersByDate@51"
+      ],
+      "ranked": [
+        "ShopService.cs#FindOrdersByDate@51",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ExportOrdersCsv@63-69"
+      ],
+      "latencyMs": 12.021374990581535
+    },
+    {
+      "id": "ru013",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "показать страницу списка заказов",
+      "relevant": [
+        "ShopService.cs#PaginateOrders@57"
+      ],
+      "ranked": [
+        "ShopService.cs#PaginateOrders@57",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#RetryAsync@77-90"
+      ],
+      "latencyMs": 338.7843329983298
+    },
+    {
+      "id": "ru014",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Первая страница заказов имеет номер один. Где вычисляется смещение?",
+      "relevant": [
+        "ShopService.cs#PaginateOrders@57"
+      ],
+      "ranked": [
+        "ShopService.cs#PaginateOrders@57",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#HashPassword@16-21"
+      ],
+      "latencyMs": 15.043332998175174
+    },
+    {
+      "id": "ru015",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "выгрузить заказы в csv с экранированием кавычек",
+      "relevant": [
+        "ShopService.cs#ExportOrdersCsv@64"
+      ],
+      "ranked": [
+        "ShopService.cs#ExportOrdersCsv@64",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#CalculateInvoiceTotal@23-29"
+      ],
+      "latencyMs": 10.90058300178498
+    },
+    {
+      "id": "ru016",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Что экранирует двойные кавычки в идентификаторе заказа при выгрузке?",
+      "relevant": [
+        "ShopService.cs#ExportOrdersCsv@64"
+      ],
+      "ranked": [
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ExportOrdersCsv@64",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 31.632332989829592
+    },
+    {
+      "id": "ru017",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "убрать повторяющиеся почтовые адреса без учёта регистра",
+      "relevant": [
+        "ShopService.cs#DeduplicateEmails@72"
+      ],
+      "ranked": [
+        "ShopService.cs#DeduplicateEmails@72",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 11.598666998906992
+    },
+    {
+      "id": "ru018",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Где адреса клиентов очищают от пробелов перед удалением повторов?",
+      "relevant": [
+        "ShopService.cs#DeduplicateEmails@72"
+      ],
+      "ranked": [
+        "ShopService.cs#DeduplicateEmails@72",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48"
+      ],
+      "latencyMs": 34.03687500394881
+    },
+    {
+      "id": "ru019",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "повторить неудачный сетевой запрос с задержкой",
+      "relevant": [
+        "ShopService.cs#RetryAsync@78"
+      ],
+      "ranked": [
+        "ShopService.cs#RetryAsync@78",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#ConvertCurrency@31-36"
+      ],
+      "latencyMs": 192.03945899789687
+    },
+    {
+      "id": "ru020",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Как отменить повторные попытки сетевой операции во время ожидания?",
+      "relevant": [
+        "ShopService.cs#RetryAsync@78"
+      ],
+      "ranked": [
+        "ShopService.cs#RetryAsync@78",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#HashPassword@16-21"
+      ],
+      "latencyMs": 13.28704200568609
+    },
+    {
+      "id": "ru021",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "проверить размер и расширение загружаемого файла",
+      "relevant": [
+        "ShopService.cs#ValidateUpload@93"
+      ],
+      "ranked": [
+        "ShopService.cs#ValidateUpload@93",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#MaskCardNumber@99-104",
+        "ShopService.cs#DeduplicateEmails@71-75"
+      ],
+      "latencyMs": 10.24262499413453
+    },
+    {
+      "id": "ru022",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Где ограничен размер вложения в пять миллионов байтов?",
+      "relevant": [
+        "ShopService.cs#ValidateUpload@93"
+      ],
+      "ranked": [
+        "ShopService.cs#ValidateUpload@93",
+        "ShopService.cs#ReserveStock@38-48",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#CalculateInvoiceTotal@23-29",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#DeduplicateEmails@71-75"
+      ],
+      "latencyMs": 10.265916993375868
+    },
+    {
+      "id": "ru023",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "скрыть номер банковской карты кроме последних четырёх цифр",
+      "relevant": [
+        "ShopService.cs#MaskCardNumber@100"
+      ],
+      "ranked": [
+        "ShopService.cs#MaskCardNumber@100",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ConvertCurrency@31-36",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#CalculateInvoiceTotal@23-29"
+      ],
+      "latencyMs": 10.39933400170412
+    },
+    {
+      "id": "ru024",
+      "corpus": "small",
+      "kind": "ru",
+      "query": "Как скрыть номер карты и оставить видимым только хвост?",
+      "relevant": [
+        "ShopService.cs#MaskCardNumber@100"
+      ],
+      "ranked": [
+        "ShopService.cs#MaskCardNumber@100",
+        "ShopService.cs#ExportOrdersCsv@63-69",
+        "ShopService.cs#RetryAsync@77-90",
+        "ShopService.cs#ValidateToken@10-14",
+        "ShopService.cs#DeduplicateEmails@71-75",
+        "ShopService.cs#PaginateOrders@56-61",
+        "ShopService.cs#HashPassword@16-21",
+        "ShopService.cs#FindOrdersByDate@50-54",
+        "ShopService.cs#ValidateUpload@92-97",
+        "ShopService.cs#ReserveStock@38-48"
+      ],
+      "latencyMs": 10.261832998367026
+    },
+    {
+      "id": "ru025",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как отсортировать английские названия, игнорируя начальный артикль?",
+      "relevant": [
+        "ArticlePrefixSort.cs#AppendArticlePrefix@13"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382",
+        "ArticlePrefixSort.cs#AppendArticlePrefix@13",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1145-1173",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "ArticlePrefixSort.cs#IsArticle@87-94",
+        "NumberToWordsExtension.cs#ToOrdinalWords@20-28",
+        "Transformer/ToTitleCase.cs#UsesCultureSensitiveAsciiCasing@142-144",
+        "InflectorExtensions.cs#Underscore@345-372"
+      ],
+      "latencyMs": 104.63116699247621
+    },
+    {
+      "id": "ru026",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где The переносится в конец элемента массива перед сортировкой?",
+      "relevant": [
+        "ArticlePrefixSort.cs#AppendArticlePrefix@13"
+      ],
+      "ranked": [
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "ArticlePrefixSort.cs#AppendArticlePrefix@13",
+        "ArticlePrefixSort.cs#PrependArticleSuffix@107-158",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "Inflections/InflectionUnicodeData.cs#DecodeUnicodeLetterMarkRanges@1103-1121",
+        "ArticlePrefixSort.cs#IsArticle@87-94",
+        "Inflections/InflectionUnicodeData.cs#DecodeMappingRanges@418-439",
+        "TruncateFrom.cs#TruncateFrom.cs@1-17",
+        "Bytes/ByteSize.cs#FromTerabytes@365-366",
+        "Inflections/InflectionUnicodeData.cs#DecodeUnicodeCaseRanges@304-321"
+      ],
+      "latencyMs": 105.6227079970995
+    },
+    {
+      "id": "ru027",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как вернуть артикль с конца названия на исходное место?",
+      "relevant": [
+        "ArticlePrefixSort.cs#PrependArticleSuffix@112"
+      ],
+      "ranked": [
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "ArticlePrefixSort.cs#AppendArticlePrefix@8-43",
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1145-1173",
+        "Truncation/FixedNumberOfWordsTruncator.cs#TruncateFromRight@47-73",
+        "ArticlePrefixSort.cs#IsArticle@87-94"
+      ],
+      "latencyMs": 43.90195901214611
+    },
+    {
+      "id": "ru028",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как восстановить заголовки после сортировки с вынесенным артиклем?",
+      "relevant": [
+        "ArticlePrefixSort.cs#PrependArticleSuffix@112"
+      ],
+      "ranked": [
+        "ArticlePrefixSort.cs#AppendArticlePrefix@8-43",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "ArticlePrefixSort.cs#IsArticle@87-94",
+        "InflectorExtensions.cs#TryUnderscoreAscii@464-506",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "ArticlePrefixSort.cs#PrependArticleSuffix@112",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "InflectorExtensions.cs#Underscore@345-372",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165"
+      ],
+      "latencyMs": 42.59462500340305
+    },
+    {
+      "id": "ru029",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как представить целое число римскими цифрами?",
+      "relevant": [
+        "RomanNumeralExtensions.cs#ToRoman@168"
+      ],
+      "ranked": [
+        "RomanNumeralExtensions.cs#GetRomanNumeralCharValue@29-42",
+        "RomanNumeralExtensions.cs#FromRoman@59-88",
+        "RomanNumeralExtensions.cs#ToRoman@168",
+        "RomanNumeralExtensions.cs#FromRoman@90-142",
+        "RomanNumeralExtensions.cs#IsInvalidRomanNumeral@195-196",
+        "MetricNumeralExtensions.cs#new@75-170",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@56-56",
+        "MetricNumeralExtensions.cs#BuildMetricRepresentation@376-509",
+        "TupleizeExtensions.cs#Tupleize@11-62",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@50-50"
+      ],
+      "latencyMs": 72.33329200244043
+    },
+    {
+      "id": "ru030",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где получить XIV из числа 14?",
+      "relevant": [
+        "RomanNumeralExtensions.cs#ToRoman@168"
+      ],
+      "ranked": [
+        "NumberToTimeSpanExtensions.cs#Weeks@699-710",
+        "NumberToTimeSpanExtensions.cs#Weeks@673-684",
+        "NumberToTimeSpanExtensions.cs#Weeks@660-671",
+        "NumberToTimeSpanExtensions.cs#Weeks@634-645",
+        "RomanNumeralExtensions.cs#FromRoman@59-88",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "NumberToTimeSpanExtensions.cs#Weeks@608-619",
+        "NumberToTimeSpanExtensions.cs#Weeks@647-658",
+        "RomanNumeralExtensions.cs#ToRoman@168",
+        "NumberToWordsExtension.cs#ToWords@272-293"
+      ],
+      "latencyMs": 446.1407920025522
+    },
+    {
+      "id": "ru031",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как прочитать римское число из строки string?",
+      "relevant": [
+        "RomanNumeralExtensions.cs#FromRoman@83"
+      ],
+      "ranked": [
+        "StringHumanizeExtensions.cs#FromPascalCase@81-84",
+        "Truncation/ITruncator.cs#Truncate@8-17",
+        "StringHumanizeExtensions.cs#Concat@353-354",
+        "StringHumanizeExtensions.cs#Concat@356-357",
+        "StringHumanizeExtensions.cs#IsAsciiDigit@323-324",
+        "StringHumanizeExtensions.cs#Concat@350-351",
+        "RomanNumeralExtensions.cs#GetRomanNumeralCharValue@29-42",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@56-56",
+        "RomanNumeralExtensions.cs#FromRoman@83",
+        "RomanNumeralExtensions.cs#FromRoman@90-142"
+      ],
+      "latencyMs": 43.22449999745004
+    },
+    {
+      "id": "ru032",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как превратить строку с IV в целое число через строковую перегрузку?",
+      "relevant": [
+        "RomanNumeralExtensions.cs#FromRoman@83"
+      ],
+      "ranked": [
+        "RomanNumeralExtensions.cs#FromRoman@83",
+        "RomanNumeralExtensions.cs#ToRoman@144-193",
+        "RomanNumeralExtensions.cs#FromRoman@90-142",
+        "TupleizeExtensions.cs#Tupleize@11-62",
+        "Bytes/ByteSize.cs#replace@534-538",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1145-1173",
+        "Inflections/Vocabulary.cs#AddSingular@95-101",
+        "GlobalUsings.cs#GlobalUsings.cs@1-10",
+        "OrdinalizeExtensions.cs#Ordinalize@14-19",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromLeft@48-81"
+      ],
+      "latencyMs": 24.901542012230493
+    },
+    {
+      "id": "ru033",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как превратить азимут в стрелку компаса?",
+      "relevant": [
+        "HeadingExtensions.cs#ToHeadingArrow@53"
+      ],
+      "ranked": [
+        "PolyfillShims.cs#IsFinite@79-84",
+        "PolyfillShims2.cs#PolyfillShims2.cs@1-9",
+        "Transformer/ToTitleCase.cs#UsesCultureSensitiveAsciiCasing@142-144",
+        "Inflections/Vocabularies.cs#BuildDefault@111-270",
+        "Bytes/ByteSize.cs#MaskFormatLiterals@1081-1121",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1145-1173",
+        "PolyfillShims.cs#IsIntegral@86-95",
+        "Inflections/Vocabulary.cs#AddPlural@87-93",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382"
+      ],
+      "latencyMs": 35.2914579998469
+    },
+    {
+      "id": "ru034",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Какой символ показать для направления, заданного в градусах?",
+      "relevant": [
+        "HeadingExtensions.cs#ToHeadingArrow@53"
+      ],
+      "ranked": [
+        "HeadingExtensions.cs#ToHeadingArrow@53",
+        "MetricNumeralExtensions.cs#new@75-170",
+        "Bytes/ByteSize.cs#MaskFormatLiterals@1081-1121",
+        "Inflections/Vocabulary.cs#IsHorizontalWhitespace@298-299",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Bytes/ByteSize.cs#IsNumberFormatCharacter@1793-1797",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "MetricNumeralExtensions.cs#ReplaceNameBySymbol@334-341",
+        "Inflections/InflectionEngine.cs#RegionEquals@1019-1052"
+      ],
+      "latencyMs": 40.125291008735076
+    },
+    {
+      "id": "ru035",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как восстановить угол компаса по одному символу стрелки?",
+      "relevant": [
+        "HeadingExtensions.cs#FromHeadingArrow@87"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#CompareSimpleCase@332-351",
+        "StringHumanizeExtensions.cs#IsSpacingSeparator@293-294",
+        "Bytes/ByteSize.cs#FindFormatUnit@1015-1079",
+        "Inflections/Vocabulary.cs#MatchUpperCase@384-389",
+        "Bytes/ByteSize.cs#TryConsumeNumberFormatToken@1780-1791",
+        "InflectorExtensions.cs#TryUnderscoreAscii@464-506",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1145-1173",
+        "Inflections/Vocabulary.cs#AddSingular@95-101",
+        "MetricNumeralExtensions.cs#ReplaceNameBySymbol@334-341",
+        "Inflections/InflectionUnicodeData.cs#TryGetScript@454-489"
+      ],
+      "latencyMs": 20.592333006788976
+    },
+    {
+      "id": "ru036",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где перегрузка для char переводит стрелку в градусы?",
+      "relevant": [
+        "HeadingExtensions.cs#FromHeadingArrow@87"
+      ],
+      "ranked": [
+        "Inflections/InflectionBundle.Text.cs#TryProjectUpper@48-92",
+        "Inflections/Vocabulary.cs#IsHorizontalWhitespace@298-299",
+        "Inflections/InflectionEngine.cs#ReadScalar@982-993",
+        "HeadingExtensions.cs#ToHeadingArrow@47-58",
+        "Transformer/ToTitleCase.cs#SetCharIfChanged@111-120",
+        "Bytes/ByteSize.cs#SanitizeNumericFormat@919-978",
+        "RomanNumeralExtensions.cs#GetRomanNumeralCharValue@29-42",
+        "Inflections/InflectionUnicodeData.cs#ReadScalar@441-452",
+        "Inflections/InflectionEngine.cs#ReadScalar@1068-1082",
+        "Bytes/ByteSize.cs#MaskFormatLiterals@1081-1121"
+      ],
+      "latencyMs": 25.245583994546905
+    },
+    {
+      "id": "ru037",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как прочитать сокращённую сторону света в указанной культуре?",
+      "relevant": [
+        "HeadingExtensions.cs#FromAbbreviatedHeading@74"
+      ],
+      "ranked": [
+        "ClockNotationRounding.cs#ClockNotationRounding.cs@1-17",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "Inflections/InflectionEngine.cs#CompareTo@925-965",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "Inflections/Vocabulary.cs#IsHorizontalWhitespace@298-299",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "Inflections/CultureResolutionRecord.cs#CultureResolutionRecord.cs@1-13",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672"
+      ],
+      "latencyMs": 88.49004199146293
+    },
+    {
+      "id": "ru038",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как определить градусы по локализованной аббревиатуре направления?",
+      "relevant": [
+        "HeadingExtensions.cs#FromAbbreviatedHeading@74"
+      ],
+      "ranked": [
+        "HeadingExtensions.cs#ToHeadingArrow@47-58",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "LocalizedMetricScaleWordCatalog.cs#TryResolve@5-26",
+        "HeadingExtensions.cs#FromAbbreviatedHeading@60-66",
+        "Inflections/InflectionEngine.cs#RegionEquals@1019-1052",
+        "Inflections/InflectionUnicodeData.cs#GetCase@279-302",
+        "Inflections/InflectionEngine.cs#TryCreateReverseCandidate@634-692",
+        "Inflections/InflectionUnicodeData.cs#GetScripts@491-514",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "NumberToWordsExtension.cs#ToWords@272-293"
+      ],
+      "latencyMs": 28.051707995473407
+    },
+    {
+      "id": "ru039",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как вывести десятичное число в виде обыкновенной дроби?",
+      "relevant": [
+        "FractionalizeExtensions.cs#Fractionalize@36"
+      ],
+      "ranked": [
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "ChineseFinancialNumeralExtensions.cs#CreateConverter@72-89",
+        "TimeSpanHumanizeExtensions.cs#RoundToFractionalSecondPrecision@362-371",
+        "TimeSpanDehumanizeExtensions.cs#TryGetExactTicks@175-215",
+        "OrdinalizeExtensions.cs#UsesInvariantDigits@451-465",
+        "TimeSpanHumanizeExtensions.cs#HasVisibleFractionalSeconds@373-379",
+        "TimeSpanHumanizeExtensions.cs#GetFractionalSeconds@515-518",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "TimeSpanHumanizeExtensions.cs#SaturateToInt@553-554",
+        "NumberToWordsExtension.cs#ToWords@180-200"
+      ],
+      "latencyMs": 32.52729099767748
+    },
+    {
+      "id": "ru040",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где строится дробная запись с числителем и знаменателем?",
+      "relevant": [
+        "FractionalizeExtensions.cs#Fractionalize@36"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Inflections/InflectionEngine.cs#InflectionBundle@47-76",
+        "Inflections/InflectionEngine.cs#InflectionBundle@16-45",
+        "Inflections/InflectionEngine.cs#TryGetStem@782-839",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "Inflections/InflectionEngine.cs#TrySelectDirectReverseCandidate@481-523",
+        "MetricNumeralExtensions.cs#BuildMetricNumber@311-332",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "Inflections/InflectionEngine.cs#InflectReverseProductive@376-479"
+      ],
+      "latencyMs": 83.80150000448339
+    },
+    {
+      "id": "ru041",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где из строки с метрической приставкой восстанавливают число?",
+      "relevant": [
+        "MetricNumeralExtensions.cs#FromMetric@141"
+      ],
+      "ranked": [
+        "MetricNumeralExtensions.cs#CleanRepresentation@281-298",
+        "MetricNumeralExtensions.cs#ReplaceNameBySymbol@334-341",
+        "MetricNumeralExtensions.cs#FormatLongWithTrailingZeros@48-51",
+        "MetricNumeralExtensions.cs#new@75-170",
+        "MetricNumeralExtensions.cs#IsInvalidMetricNumeral@638-654",
+        "MetricNumeralExtensions.cs#ShouldKeepTrailingZeros@37-46",
+        "MetricNumeralExtensions.cs#IsOutOfRange@625-636",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@754-755",
+        "MetricNumeralExtensions.cs#GetUnitText@577-586",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@847-859"
+      ],
+      "latencyMs": 27.184499995200895
+    },
+    {
+      "id": "ru042",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как разобрать числовую запись с суффиксом масштаба?",
+      "relevant": [
+        "MetricNumeralExtensions.cs#FromMetric@141"
+      ],
+      "ranked": [
+        "Inflections/InflectionEngine.cs#GetAffixLength@1094-1097",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@754-755",
+        "MetricNumeralExtensions.cs#ShouldKeepTrailingZeros@37-46",
+        "TimeSpanDehumanizeExtensions.cs#SkipWhitespace@164-170",
+        "MetricNumeralExtensions.cs#IsOutOfRange@625-636",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Inflections/InflectionEngine.cs#TryGetStem@782-839",
+        "Bytes/ByteSize.cs#TryConsumeNumberFormatToken@1780-1791",
+        "TimeSpanHumanizeExtensions.cs#SaturateToInt@553-554"
+      ],
+      "latencyMs": 24.052207998465747
+    },
+    {
+      "id": "ru043",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как сократить дробное число с помощью метрического суффикса?",
+      "relevant": [
+        "MetricNumeralExtensions.cs#ToMetric@259"
+      ],
+      "ranked": [
+        "MetricNumeralExtensions.cs#CleanRepresentation@281-298",
+        "MetricNumeralExtensions.cs#ShouldKeepTrailingZeros@37-46",
+        "MetricNumeralExtensions.cs#IsOutOfRange@625-636",
+        "MetricNumeralExtensions.cs#ReplaceNameBySymbol@334-341",
+        "MetricNumeralExtensions.cs#new@75-170",
+        "MetricNumeralExtensions.cs#FormatLongWithTrailingZeros@48-51",
+        "MetricNumeralFormats.cs#MetricNumeralFormats.cs@1-43",
+        "MetricNumeralExtensions.cs#BuildRepresentation@511-541",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "MetricNumeralExtensions.cs#GetUnitText@577-586"
+      ],
+      "latencyMs": 20.54866700200364
+    },
+    {
+      "id": "ru044",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где форматируются величины типа double с заданным числом знаков и приставкой?",
+      "relevant": [
+        "MetricNumeralExtensions.cs#ToMetric@259"
+      ],
+      "ranked": [
+        "NumberToNumberExtensions.cs#Hundreds@139-151",
+        "Bytes/ByteSize.cs#output@540-540",
+        "NumberToNumberExtensions.cs#Millions@281-293",
+        "NumberToNumberExtensions.cs#Tens@68-80",
+        "Bytes/ByteSize.cs#FromBytes@314-315",
+        "NumberToNumberExtensions.cs#Thousands@210-222",
+        "Bytes/ByteSize.cs#FromMegabytes@333-334",
+        "Inflections/InflectionModels.cs#InflectionQuantity@72-78",
+        "NumberToNumberExtensions.cs#Billions@364-379",
+        "Bytes/ByteSize.cs#FromTerabytes@365-366"
+      ],
+      "latencyMs": 64.13004199566785
+    },
+    {
+      "id": "ru045",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как превратить имя идентификатора в заголовок из слов?",
+      "relevant": [
+        "InflectorExtensions.cs#Titleize@153"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Inflections/CultureResolutionRecord.cs#CultureResolutionRecord.cs@1-13",
+        "Inflections/Vocabulary.cs#ApplyAcronyms@301-312",
+        "Inflections/Vocabulary.cs#ApplyRules@212-215",
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382",
+        "InflectorExtensions.cs#Kebaberize@411-436",
+        "Inflections/Vocabularies.cs#NormalizeAcronyms@20-21",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178"
+      ],
+      "latencyMs": 18.08641701063607
+    },
+    {
+      "id": "ru046",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как получить удобочитаемый заголовок с заглавными буквами из имени свойства?",
+      "relevant": [
+        "InflectorExtensions.cs#Titleize@153"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#GetCase@279-302",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "Inflections/Vocabularies.cs#BuildDefault@111-270",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "LocalizedMetricScaleWordCatalog.cs#TryResolve@5-26",
+        "Inflections/InflectionBundle.Text.cs#IsDefinitelyNormalized@293-314",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "InflectorExtensions.cs#TryUnderscoreAscii@464-506"
+      ],
+      "latencyMs": 30.369290994713083
+    },
+    {
+      "id": "ru047",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как собрать PascalCase и сохранить уже прописные буквы?",
+      "relevant": [
+        "InflectorExtensions.cs#Pascalize@205"
+      ],
+      "ranked": [
+        "InflectorExtensions.cs#Pascalize@205",
+        "InflectorExtensions.cs#Pascalize@160-186",
+        "StringHumanizeExtensions.cs#Humanize@228-278",
+        "StringHumanizeExtensions.cs#Humanize@326-347",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@18-18",
+        "StringDehumanizeExtensions.cs#Dehumanize@8-46",
+        "StringHumanizeExtensions.cs#FromPascalCaseRegex@42-79",
+        "InflectorExtensions.cs#Camelize@208-261",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@25-25",
+        "InflectorExtensions.cs#Titleize@134-158"
+      ],
+      "latencyMs": 28.131833008956164
+    },
+    {
+      "id": "ru048",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где в преобразовании строки в паскалев регистр учитывается флаг сохранения регистра?",
+      "relevant": [
+        "InflectorExtensions.cs#Pascalize@205"
+      ],
+      "ranked": [
+        "InflectorExtensions.cs#PascalizeRegex@55-55",
+        "StringHumanizeExtensions.cs#FromPascalCase@81-84",
+        "InflectorExtensions.cs#PascalizeRegex@37-37",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@25-25",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@18-18",
+        "StringHumanizeExtensions.cs#IsSpacingSeparator@293-294",
+        "Inflections/InflectionUnicodeData.cs#CompareSimpleCase@332-351",
+        "Inflections/InflectionUnicodeData.cs#FoldSimpleCase@323-324",
+        "Inflections/InflectionUnicodeData.cs#GetHashCode@377-388",
+        "Inflections/InflectionEngine.cs#ReadScalar@1068-1082"
+      ],
+      "latencyMs": 65.37741699139588
+    },
+    {
+      "id": "ru049",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где разделяют слова подчёркиваниями с возможностью сохранить регистр?",
+      "relevant": [
+        "InflectorExtensions.cs#Underscore@362"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#LetterSRegex@29-29",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@25-25",
+        "Inflections/Vocabulary.cs#LetterSRegex@25-25",
+        "Transformer/ToTitleCase.cs#WordRegex@18-18",
+        "StringHumanizeExtensions.cs#PascalCaseWordPartsRegex@18-18",
+        "InflectorExtensions.cs#PascalizeRegex@55-55",
+        "Transformer/ToTitleCase.cs#WordRegex@14-14",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "InflectorExtensions.cs#PascalizeRegex@37-37",
+        "ArticlePrefixSort.cs#IsRegexWordCharacter@96-105"
+      ],
+      "latencyMs": 19.386832995223813
+    },
+    {
+      "id": "ru050",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как получить snake_case без обязательного понижения регистра?",
+      "relevant": [
+        "InflectorExtensions.cs#Underscore@362"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#GetCase@279-302",
+        "Inflections/InflectionUnicodeData.cs#GetHashCode@377-388",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "Inflections/InflectionUnicodeData.cs#DecodeUnicodeCaseRanges@304-321",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeWithCase@611-631",
+        "Inflections/InflectionBundle.Text.cs#GetProjection@94-171",
+        "Transformer/ToTitleCase.cs#UsesCultureSensitiveAsciiCasing@142-144",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "EnumDehumanizeExtensions.cs#DehumanizeToPrivate@138-153",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@77-101"
+      ],
+      "latencyMs": 20.066124998265877
+    },
+    {
+      "id": "ru051",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как перевести имя переменной в kebab-case?",
+      "relevant": [
+        "InflectorExtensions.cs#Kebaberize@432"
+      ],
+      "ranked": [
+        "InflectorExtensions.cs#Kebaberize@432",
+        "Inflections/InflectionUnicodeData.cs#TryGetScript@454-489",
+        "InflectorExtensions.cs#Camelize@208-261",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "InflectorExtensions.cs#Underscore@322-343",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "Transformer/ToLowerCase.cs#Transform@8-11",
+        "Transformer/ToLowerCase.cs#Transform@5-6",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@77-101"
+      ],
+      "latencyMs": 17.869167000753805
+    },
+    {
+      "id": "ru052",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где имя в смешанном регистре превращают в слова через дефис?",
+      "relevant": [
+        "InflectorExtensions.cs#Kebaberize@432"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#TryGetScript@454-489",
+        "Inflections/InflectionEngine.cs#TryGetStem@782-839",
+        "InflectorExtensions.cs#Kebaberize@432",
+        "Inflections/InflectionEngine.cs#IsReverseCandidateAllowed@694-718",
+        "Inflections/Vocabulary.cs#LetterSRegex@29-29",
+        "Inflections/Vocabulary.cs#AddSingular@95-101",
+        "Inflections/InflectionEngine.cs#InflectionBundle@47-76",
+        "Transformer/ToSentenceCase.cs#Transform@5-6",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149"
+      ],
+      "latencyMs": 19.03854199917987
+    },
+    {
+      "id": "ru053",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как образовать английскую притяжательную форму слова?",
+      "relevant": [
+        "InflectorExtensions.cs#ToPossessive@448"
+      ],
+      "ranked": [
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "Inflections/InflectionEngine.cs#Materialize@967-973",
+        "WordForm.cs#WordForm.cs@1-23",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@77-101",
+        "Inflections/InflectionEngine.cs#GetAffixLength@1094-1097",
+        "GrammaticalCase.cs#GrammaticalCase.cs:1-80@1-80",
+        "NumberToWordsExtension.cs#ToWords@180-200"
+      ],
+      "latencyMs": 21.387999993748963
+    },
+    {
+      "id": "ru054",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где добавляется апостроф владельца в английском существительном?",
+      "relevant": [
+        "InflectorExtensions.cs#ToPossessive@448"
+      ],
+      "ranked": [
+        "InflectorExtensions.cs#ToPossessive@448",
+        "ArticlePrefixSort.cs#AppendArticlePrefix@8-43",
+        "WordForm.cs#WordForm.cs@1-23",
+        "Inflections/CultureResolutionRecord.cs#CultureResolutionRecord.cs@1-13",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "InflectorExtensions.cs#Hyphenate@393-409",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "Inflections/InflectionBundle.Text.cs#GetProjection@94-171",
+        "Inflections/Vocabulary.cs#ApplyAcronyms@301-312",
+        "NumberToWordsExtension.cs#ToWords@272-293"
+      ],
+      "latencyMs": 22.13883299555164
+    },
+    {
+      "id": "ru055",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как зарегистрировать аббревиатуру в словаре склонений?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddAcronym@38"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Inflections/CultureResolutionRecord.cs#CultureResolutionRecord.cs@1-13",
+        "Inflections/InflectionEngine.cs#TryFindAcceptedSingular@720-731",
+        "HeadingExtensions.cs#FromAbbreviatedHeading@68-82",
+        "Inflections/InflectionEngine.cs#IsReverseCandidateAllowed@694-718",
+        "InflectorExtensions.cs#Kebaberize@411-436",
+        "Inflections/Vocabulary.cs#LetterSRegex@25-25",
+        "Inflections/Vocabulary.cs#LetterSRegex@29-29",
+        "Inflections/Vocabulary.cs#ApplyAcronyms@301-312"
+      ],
+      "latencyMs": 21.565041999565437
+    },
+    {
+      "id": "ru056",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где добавить акроним, чтобы словарь сохранял его написание?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddAcronym@38"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#AddAcronym@38",
+        "Inflections/Vocabulary.cs#NormalizeAcronyms@314-374",
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382",
+        "Inflections/Vocabulary.cs#ApplyAcronyms@301-312",
+        "Inflections/Vocabularies.cs#ApplyAcronyms@17-18",
+        "Inflections/Vocabularies.cs#NormalizeAcronyms@20-21",
+        "InflectorExtensions.cs#IsAcronymBoundary@511-513",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "StringHumanizeExtensions.cs#Humanize@228-278",
+        "ArticlePrefixSort.cs#AppendArticlePrefix@8-43"
+      ],
+      "latencyMs": 19.936083001084626
+    },
+    {
+      "id": "ru057",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как задать исключение для неправильного множественного числа?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddIrregular@64"
+      ],
+      "ranked": [
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "RomanNumeralExtensions.cs#GetRomanNumeralCharValue@29-42",
+        "RomanNumeralExtensions.cs#IsInvalidRomanNumeral@195-196",
+        "MetricNumeralExtensions.cs#ShouldKeepTrailingZeros@37-46",
+        "NumberToNumberExtensions.cs#Tens@54-66",
+        "NumberToNumberExtensions.cs#Tens@26-38",
+        "OrdinalizeExtensions.cs#ConvertToInt32@385-394",
+        "NumberToNumberExtensions.cs#Hundreds@125-137",
+        "FractionalizeExtensions.cs#Format@144-163",
+        "OrdinalizeExtensions.cs#GetOrdinalNumberFormatting@428-442"
+      ],
+      "latencyMs": 21.504874996026047
+    },
+    {
+      "id": "ru058",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где в словаре связать нестандартную пару единственного и множественного числа?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddIrregular@64"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "ChineseFinancialNumeralExtensions.cs#CreateConverter@72-89",
+        "OrdinalizeExtensions.cs#NormalizeOrdinalNumberString@475-493",
+        "FractionalizeExtensions.cs#TryGetVulgarFraction@165-191",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@50-50",
+        "ToQuantityExtensions.cs#ConcatWithSpace@154-166",
+        "OrdinalizeExtensions.cs#Ordinalize@14-19"
+      ],
+      "latencyMs": 21.44320799561683
+    },
+    {
+      "id": "ru059",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как зарегистрировать неисчисляемое существительное?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddUncountable@84"
+      ],
+      "ranked": [
+        "Inflections/InflectionBundle.Text.cs#IsScriptEligible@192-193",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@56-56",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@50-50",
+        "PolyfillShims.cs#ThrowIfNegative@25-34",
+        "ArticlePrefixSort.cs#IsRegexWordCharacter@96-105",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Inflections/CultureResolutionRecord.cs#CultureResolutionRecord.cs@1-13",
+        "Inflections/Vocabulary.cs#LetterSRegex@29-29"
+      ],
+      "latencyMs": 19.06825001060497
+    },
+    {
+      "id": "ru060",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где сказать словарю, что слово не меняет форму по числам?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddUncountable@84"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "NumberToWordsExtension.cs#ToWords@109-124",
+        "WordForm.cs#WordForm.cs@1-23",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "OrdinalizeExtensions.cs#Ordinalize@265-272",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@77-101",
+        "PluralizationForms.cs#Normalize@193-196",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@754-755"
+      ],
+      "latencyMs": 21.234832995105535
+    },
+    {
+      "id": "ru061",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как добавить собственное правило получения множественного числа?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddPlural@92"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#AddSingular@95-101",
+        "NumberToNumberExtensions.cs#Hundreds@125-137",
+        "NumberToNumberExtensions.cs#Tens@54-66",
+        "OrdinalizeExtensions.cs#Ordinalize@258-263",
+        "OrdinalizeExtensions.cs#Ordinalize@136-141",
+        "OrdinalizeExtensions.cs#CreateOrdinalNumberFormatting@444-449",
+        "OrdinalizeExtensions.cs#NormalizeOrdinalNumberString@475-493",
+        "NumberToNumberExtensions.cs#Millions@267-279",
+        "OrdinalizeExtensions.cs#Ordinalize@14-19",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415"
+      ],
+      "latencyMs": 23.091583003406413
+    },
+    {
+      "id": "ru062",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где регистрируется пара шаблон и замена для образования plural?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddPlural@92"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#AddPlural@92",
+        "PluralizationForms.cs#TryGetForm@145-166",
+        "PluralizationForms.cs#Invariant@79-87",
+        "Inflections/Vocabulary.cs#MarkRulesAsBuiltIn@103-114",
+        "InflectorExtensions.cs#Pluralize@67-97",
+        "PluralizationForms.cs#PluralizationForms@12-42",
+        "LocalizedMetricScaleWordCatalog.cs#Select@33-45",
+        "Inflections/Vocabulary.cs#Pluralize@116-160",
+        "Inflections/Vocabulary.cs#AddIrregular@58-78",
+        "CardinalPluralCategory.cs#CardinalPluralCategory.cs@1-41"
+      ],
+      "latencyMs": 24.109417005092837
+    },
+    {
+      "id": "ru063",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как задать правило для восстановления единственного числа?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddSingular@100"
+      ],
+      "ranked": [
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "TimeSpanHumanizeExtensions.cs#SaturateToInt@553-554",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "RomanNumeralExtensions.cs#IsInvalidRomanNumeral@195-196",
+        "NumberToWordsExtension.cs#ToTuple@82-88",
+        "OrdinalizeExtensions.cs#ConvertToInt32@385-394",
+        "OrdinalizeExtensions.cs#Ordinalize@258-263",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@50-50",
+        "MetricNumeralExtensions.cs#ShouldKeepTrailingZeros@37-46"
+      ],
+      "latencyMs": 24.35341700038407
+    },
+    {
+      "id": "ru064",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Куда передать шаблон и замену для образования singular?",
+      "relevant": [
+        "Inflections/Vocabulary.cs#AddSingular@100"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#AddSingular@100",
+        "LocalizedMetricScaleWordCatalog.cs#Select@33-45",
+        "Inflections/InflectionEngine.cs#TryFindAcceptedSingular@733-780",
+        "InflectorExtensions.cs#Singularize@99-132",
+        "PluralizationForms.cs#TrySingularize@114-143",
+        "PluralizationForms.cs#PluralizationForms@12-42",
+        "Inflections/Vocabulary.cs#AddIrregular@58-78",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Inflections/Vocabulary.cs#Singularize@162-210",
+        "NumberToWordsExtension.cs#ToWords@180-200"
+      ],
+      "latencyMs": 53.25091700069606
+    },
+    {
+      "id": "ru065",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как записать целое типа int словами по индийской системе счисления?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToIndianWords@106"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#FoldSimpleCase@323-324",
+        "Inflections/InflectionUnicodeData.cs#ToLowerSimple@326-327",
+        "Inflections/InflectionEngine.cs#CompareInflectionKeys@1062-1063",
+        "Inflections/InflectionEngine.cs#FoldSimpleCase@1112-1113",
+        "Inflections/InflectionEngine.cs#FoldInflectionScalar@1065-1066",
+        "TimeSpanHumanizeExtensions.cs#SaturateToInt@553-554",
+        "Transformer/ToTitleCase.cs#AllCapitals@204-216",
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "Inflections/InflectionUnicodeData.cs#ToUpperSimple@329-330",
+        "OrdinalizeExtensions.cs#ConvertToInt32@385-394"
+      ],
+      "latencyMs": 27.610250006546266
+    },
+    {
+      "id": "ru066",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где для 32-битного числа выбирается индийская шкала крупных чисел?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToIndianWords@106"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToIndianWords@106",
+        "IndianScaleStyle.cs#IndianScaleStyle.cs@1-17",
+        "OrdinalizeExtensions.cs#ConvertToInt32@385-394",
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "PolyfillShims.cs#IsFinite@40-45",
+        "NumberToWordsExtension.cs#ToIndianWords@231-252",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "PolyfillShims.cs#IsInfinityFast@58-63",
+        "Inflections/InflectionEngine.cs#ReadScalar@982-993",
+        "PolyfillShims.cs#IsIntegral@47-56"
+      ],
+      "latencyMs": 31.480666002607904
+    },
+    {
+      "id": "ru067",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как получить порядковое числительное с явно заданным грамматическим родом для int?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToOrdinalWords@55"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#GetNormalCaseTimeAsInteger@872-880",
+        "Inflections/InflectionUnicodeData.cs#ToLowerSimple@326-327",
+        "Inflections/InflectionUnicodeData.cs#FoldSimpleCase@323-324",
+        "Inflections/InflectionUnicodeData.cs#MapSimple@391-416",
+        "Inflections/InflectionEngine.cs#ReadScalar@1068-1082",
+        "Inflections/InflectionEngine.cs#ReadScalar@982-993",
+        "Inflections/InflectionUnicodeData.cs#ToUpperSimple@329-330",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "TimeSpanHumanizeExtensions.cs#GetSpecialCaseMonthAsInteger@832-841",
+        "Inflections/InflectionUnicodeData.cs#CompareSimpleCase@332-351"
+      ],
+      "latencyMs": 70.0835419993382
+    },
+    {
+      "id": "ru068",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где преобразуют int в порядковое слово с родом и необязательной культурой?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToOrdinalWords@55"
+      ],
+      "ranked": [
+        "Transformer/ToTitleCase.cs#Transform@21-29",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanize@589-609",
+        "OrdinalizeExtensions.cs#ParseOrdinalNumber@472-473",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Transformer/ToTitleCase.cs#Transform@5-6",
+        "Inflections/InflectionUnicodeData.cs#FoldSimpleCase@323-324",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "Inflections/InflectionEngine.cs#FoldInflectionScalar@1065-1066",
+        "Inflections/InflectionEngine.cs#CompareInflectionKeys@1062-1063",
+        "Inflections/InflectionEngine.cs#ReadScalar@982-993"
+      ],
+      "latencyMs": 69.18862499878742
+    },
+    {
+      "id": "ru069",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как для числа получить локализованное слово кратности?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToTuple@87"
+      ],
+      "ranked": [
+        "LocalizedMetricScaleWordCatalog.cs#TryResolve@5-26",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "Inflections/InflectionUnicodeData.cs#GetCase@279-302",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Inflections/LocalizedInflectionCatalog.cs#TrySelectCategory@8-21",
+        "Inflections/InflectionEngine.cs#TryFindAcceptedSingular@720-731",
+        "Inflections/InflectionEngine.cs#IsReverseCandidateAllowed@694-718",
+        "LocalizedMetricScaleWordCatalog.cs#Select@33-45",
+        "Inflections/InflectionUnicodeData.cs#GetScripts@491-514"
+      ],
+      "latencyMs": 16.335583990439773
+    },
+    {
+      "id": "ru070",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где int превращают в обозначение вроде английского double?",
+      "relevant": [
+        "NumberToWordsExtension.cs#ToTuple@87"
+      ],
+      "ranked": [
+        "PolyfillShims.cs#IsInfinityFast@58-63",
+        "PolyfillShims.cs#IsNaNFast@65-71",
+        "PolyfillShims.cs#IsFinite@40-45",
+        "NumberToNumberExtensions.cs#Billions@364-379",
+        "Inflections/InflectionModels.cs#InflectionQuantity@72-78",
+        "TupleizeExtensions.cs#Tupleize@11-62",
+        "NumberToNumberExtensions.cs#Tens@68-80",
+        "NumberToNumberExtensions.cs#Millions@281-293",
+        "NumberToNumberExtensions.cs#Hundreds@139-151",
+        "NumberToNumberExtensions.cs#Thousands@210-222"
+      ],
+      "latencyMs": 19.078167009865865
+    },
+    {
+      "id": "ru071",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как записать день даты DateOnly порядковыми словами в нужном падеже?",
+      "relevant": [
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@100"
+      ],
+      "ranked": [
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@55-75",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@100",
+        "DateHumanizeExtensions.cs#Humanize@79-90",
+        "DateHumanizeExtensions.cs#Humanize@92-109",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "EnumCache.cs#readonly@22-26",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "EnumCache.cs#readonly@12-17",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@8-27",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957"
+      ],
+      "latencyMs": 21.270208002533764
+    },
+    {
+      "id": "ru072",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где при словесной записи даты без времени выбирают грамматический падеж?",
+      "relevant": [
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@100"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "TimeSpanHumanizeExtensions.cs#GetTimeUnitPart@788-813",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@29-52",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@100",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeWithCase@611-631",
+        "TimeSpanHumanizeExtensions.cs#FormatTimePart@902-917",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "TimeSpanHumanizeExtensions.cs#CreatePrecisionLimitedTimeParts@707-786"
+      ],
+      "latencyMs": 28.17745800712146
+    },
+    {
+      "id": "ru073",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как вывести время словами с заданной культурой и округлением до пяти минут?",
+      "relevant": [
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@49"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "TimeSpanHumanizeExtensions.cs#GetTimeUnitPart@788-813",
+        "TimeSpanHumanizeExtensions.cs#FormatTimePart@902-917",
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@10-39",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "TimeSpanHumanizeExtensions.cs#CreatePrecisionLimitedTimeParts@707-786",
+        "DateToOrdinalWordsExtensions.cs#ToOrdinalWords@8-27"
+      ],
+      "latencyMs": 20.79224999761209
+    },
+    {
+      "id": "ru074",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где формируется локальное обозначение времени из TimeOnly с явным выбором культуры?",
+      "relevant": [
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@49"
+      ],
+      "ranked": [
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@49",
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@10-39",
+        "DateHumanizeExtensions.cs#Humanize@126-144",
+        "DateHumanizeExtensions.cs#Humanize@111-124",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "TimeSpanHumanizeExtensions.cs#GetTimeUnitPart@788-813",
+        "TimeSpanHumanizeExtensions.cs#FormatTimePart@902-917",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "TimeSpanHumanizeExtensions.cs#BuildFormatTimePart@882-900",
+        "TimeUnitToSymbolExtensions.cs#ToSymbol@8-14"
+      ],
+      "latencyMs": 20.072291008546017
+    },
+    {
+      "id": "ru075",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как безопасно разобрать текстовую длительность с результатом через out?",
+      "relevant": [
+        "TimeSpanDehumanizeExtensions.cs#TryDehumanizeTimeSpan@49"
+      ],
+      "ranked": [
+        "MetricNumeralExtensions.cs#IsOutOfRange@625-636",
+        "WordsToNumberExtension.cs#TryToNumber@57-80",
+        "WordsToNumberExtension.cs#TryToNumber@38-55",
+        "Bytes/ByteSize.cs#TryParse@1317-1318",
+        "Bytes/ByteSize.cs#TryParse@1314-1315",
+        "DateHumanizeExtensions.cs#Humanize@45-57",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "DateHumanizeExtensions.cs#Humanize@111-124",
+        "WordsToNumberExtension.cs#ToNumber@11-36"
+      ],
+      "latencyMs": 37.193832991761155
+    },
+    {
+      "id": "ru076",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как проверить понятность текстового интервала без исключения и получить TimeSpan?",
+      "relevant": [
+        "TimeSpanDehumanizeExtensions.cs#TryDehumanizeTimeSpan@49"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#GetFractionalSeconds@515-518",
+        "TimeSpanHumanizeExtensions.cs#ToTimeSpan@572-586",
+        "TimeSpanHumanizeExtensions.cs#GetSpecialCaseMonthAsInteger@832-841",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeWithCase@611-631",
+        "TimeSpanHumanizeExtensions.cs#GetTimeUnitPart@788-813",
+        "TimeSpanHumanizeExtensions.cs#GetSpecialCaseYearAsInteger@843-844",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanize@589-609",
+        "TimeSpanHumanizeExtensions.cs#GetNormalCaseTimeAsInteger@872-880",
+        "TimeSpanHumanizeExtensions.cs#GetSpecialCaseWeeksAsInteger@846-854"
+      ],
+      "latencyMs": 23.345084002357908
+    },
+    {
+      "id": "ru077",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как превратить строковое описание длительности в TimeSpan или получить исключение?",
+      "relevant": [
+        "TimeSpanDehumanizeExtensions.cs#DehumanizeTimeSpan@26"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#ToTimeSpan@572-586",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanize@589-609",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeWithCase@611-631",
+        "TimeSpanHumanizeExtensions.cs#FormatTimePart@902-917",
+        "NumberToTimeSpanExtensions.cs#Days@593-606",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "TimeSpanHumanizeExtensions.cs#GetSpecialCaseYearAsInteger@843-844",
+        "NumberToTimeSpanExtensions.cs#Hours@474-487",
+        "TimeSpanDehumanizeExtensions.cs#IsAsciiDigit@172-173",
+        "TimeSpanHumanizeExtensions.cs#GetFractionalSeconds@515-518"
+      ],
+      "latencyMs": 20.595499998307787
+    },
+    {
+      "id": "ru078",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где обычный разбор текстового интервала возвращает длительность напрямую?",
+      "relevant": [
+        "TimeSpanDehumanizeExtensions.cs#DehumanizeTimeSpan@26"
+      ],
+      "ranked": [
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "ArticlePrefixSort.cs#IsArticle@87-94",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "TimeSpanHumanizeExtensions.cs#ToTimeSpan@572-586",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "TimeSpanHumanizeExtensions.cs#GetFractionalSeconds@515-518",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#LastIndexOfWhiteSpace@112-124",
+        "TimeSpanDehumanizeExtensions.cs#TryDehumanizeTimeSpan@36-59",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672"
+      ],
+      "latencyMs": 24.332624991075136
+    },
+    {
+      "id": "ru079",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как записать длинное целое китайскими финансовыми иероглифами?",
+      "relevant": [
+        "ChineseFinancialNumeralExtensions.cs#ToChineseFinancialCharacters@51"
+      ],
+      "ranked": [
+        "ChineseFinancialNumeralExtensions.cs#CreateConverter@72-89",
+        "ChineseFinancialNumeralExtensions.cs#ToChineseFinancialCharacters@18-32",
+        "ChineseFinancialNumeralExtensions.cs#ToChineseFinancialCharacters@51",
+        "MetricNumeralExtensions.cs#FormatLongWithTrailingZeros@48-51",
+        "Inflections/InflectionUnicodeData.cs#TryGetScript@454-489",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "Inflections/InflectionEngine.cs#GetAffixLength@1094-1097",
+        "TimeSpanDehumanizeExtensions.cs#TryGetExactTicks@175-215",
+        "RomanNumeralExtensions.cs#ValidRomanNumeral@56-56",
+        "Bytes/ByteSize.cs#TryGetExponentLength@1751-1778"
+      ],
+      "latencyMs": 28.091125001083128
+    },
+    {
+      "id": "ru080",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где для long выбирается китайская банковская запись числа?",
+      "relevant": [
+        "ChineseFinancialNumeralExtensions.cs#ToChineseFinancialCharacters@51"
+      ],
+      "ranked": [
+        "OrdinalizeExtensions.cs#ConvertOrdinalizer@360-363",
+        "MetricNumeralExtensions.cs#FormatLongWithTrailingZeros@48-51",
+        "NumberToNumberExtensions.cs#Hundreds@125-137",
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "NumberToNumberExtensions.cs#Tens@54-66",
+        "TimeSpanHumanizeExtensions.cs#ToTimeSpan@572-586",
+        "OrdinalizeExtensions.cs#ConvertOrdinalizer@365-368",
+        "NumberToNumberExtensions.cs#Hundreds@111-123",
+        "Bytes/ByteSize.cs#FromBits@308-309",
+        "ChineseFinancialNumeralExtensions.cs#CreateConverter@72-89"
+      ],
+      "latencyMs": 22.64666699920781
+    },
+    {
+      "id": "ru081",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как ограничить текст количеством слов?",
+      "relevant": [
+        "Truncation/FixedNumberOfWordsTruncator.cs#Truncate@9"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "Inflections/Vocabulary.cs#IsUncountable@255-256",
+        "ArticlePrefixSort.cs#IsArticle@87-94",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "NumberToWordsExtension.cs#ToTuple@82-88",
+        "Bytes/ByteSize.cs#TryConsumeNumberFormatToken@1780-1791",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165",
+        "HeadingTable.cs#TryParseAbbreviated@13-26"
+      ],
+      "latencyMs": 46.723999999812804
+    },
+    {
+      "id": "ru082",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где при сокращении строки лимит считают в словах?",
+      "relevant": [
+        "Truncation/FixedNumberOfWordsTruncator.cs#Truncate@9"
+      ],
+      "ranked": [
+        "Inflections/Vocabulary.cs#MatchesAt@415-417",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "Inflections/Vocabulary.cs#ApplyRules@212-215",
+        "Inflections/Vocabulary.cs#RemoveAcronym@376-382",
+        "Inflections/Vocabulary.cs#ApplyRules@217-253",
+        "Inflections/Vocabulary.cs#IsFullMatch@409-413",
+        "Inflections/Vocabulary.cs#LetterSRegex@29-29",
+        "StringHumanizeExtensions.cs#IsSpacingSeparator@293-294",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromLeft@48-81",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#LastIndexOfWhiteSpace@112-124"
+      ],
+      "latencyMs": 23.36812499561347
+    },
+    {
+      "id": "ru083",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как обрезать строку до фиксированной длины вместе с маркером усечения?",
+      "relevant": [
+        "Truncation/FixedLengthTruncator.cs#Truncate@9"
+      ],
+      "ranked": [
+        "Truncation/FixedLengthTruncator.cs#Truncate@9",
+        "Truncation/FixedNumberOfWordsTruncator.cs#TruncateFromRight@47-73",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "StringHumanizeExtensions.cs#Concat@353-354",
+        "Inflections/InflectionEngine.cs#TryGetStem@782-839",
+        "Truncation/FixedNumberOfWordsTruncator.cs#TruncateFromLeft@75-101",
+        "Inflections/InflectionUnicodeData.cs#TryGetPinnedLetterOrMark@1071-1101",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "InflectorExtensions.cs#TryPascalizeAscii@288-320",
+        "TruncateExtensions.cs#Truncate@59-84"
+      ],
+      "latencyMs": 25.60145799361635
+    },
+    {
+      "id": "ru084",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где считают длину итоговой строки при добавлении многоточия?",
+      "relevant": [
+        "Truncation/FixedLengthTruncator.cs#Truncate@9"
+      ],
+      "ranked": [
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromRight@83-110",
+        "ArticlePrefixSort.cs#RearrangeArticle@160-178",
+        "Inflections/InflectionEngine.cs#GetAffixLength@1094-1097",
+        "TruncateExtensions.cs#Truncate@8-30",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#TruncateFromLeft@48-81",
+        "Truncation/DynamicLengthAndPreserveWordsTruncator.cs#LastIndexOfWhiteSpace@112-124",
+        "ArticlePrefixSort.cs#TryGetArticlePrefixLength@45-85",
+        "Inflections/Vocabulary.cs#MatchesAt@415-417",
+        "Truncation/DynamicNumberOfCharactersAndPreserveWordTruncator.cs#TruncateLeft@135-221",
+        "NumberToWordsExtension.cs#ToWords@272-293"
+      ],
+      "latencyMs": 21.638541991706006
+    },
+    {
+      "id": "ru085",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как привести строку к регистру предложения в заданной культуре?",
+      "relevant": [
+        "Transformer/ToSentenceCase.cs#Transform@8"
+      ],
+      "ranked": [
+        "Transformer/ToSentenceCase.cs#Transform@8",
+        "Transformer/ToTitleCase.cs#Transform@21-29",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "Transformer/ToSentenceCase.cs#Transform@5-6",
+        "OrdinalizeExtensions.cs#Ordinalize@37-46",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165",
+        "OrdinalizeExtensions.cs#Ordinalize@159-168",
+        "NumberToWordsExtension.cs#ToOrdinalWords@20-28",
+        "OrdinalizeExtensions.cs#Ordinalize@274-286"
+      ],
+      "latencyMs": 22.51133299432695
+    },
+    {
+      "id": "ru086",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где применяется культурно-зависимое преобразование первого символа предложения?",
+      "relevant": [
+        "Transformer/ToSentenceCase.cs#Transform@8"
+      ],
+      "ranked": [
+        "NumberToWordsExtension.cs#ToOrdinalWords@20-28",
+        "Transformer/ToSentenceCase.cs#Transform@8",
+        "Transformer/ICulturedStringTransformer.cs#Transform@8-12",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "Transformer/ToTitleCase.cs#Transform@21-29",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToWords@180-200",
+        "Transformer/ToSentenceCase.cs#Transform@5-6",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "Transformer/ToTitleCase.cs#Transform@5-6"
+      ],
+      "latencyMs": 46.90779199881945
+    },
+    {
+      "id": "ru087",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как последовательно применить несколько культурно-зависимых преобразований строки?",
+      "relevant": [
+        "Transformer/To.cs#Transform@17"
+      ],
+      "ranked": [
+        "OrdinalizeExtensions.cs#Ordinalize@37-46",
+        "OrdinalizeExtensions.cs#Ordinalize@159-168",
+        "OrdinalizeExtensions.cs#Ordinalize@274-286",
+        "Transformer/To.cs#Transform@17",
+        "OrdinalizeExtensions.cs#Ordinalize@288-303",
+        "NumberToWordsExtension.cs#ToTuple@82-88",
+        "Transformer/ICulturedStringTransformer.cs#Transform@8-12",
+        "OrdinalizeExtensions.cs#FormatOrdinalNumberString@396-415",
+        "TimeOnlyToClockNotationExtensions.cs#ToClockNotation@41-53",
+        "NumberToWordsExtension.cs#ToOrdinalWords@20-28"
+      ],
+      "latencyMs": 55.49583300307859
+    },
+    {
+      "id": "ru088",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где цепочке преобразователей передают одну и ту же культуру?",
+      "relevant": [
+        "Transformer/To.cs#Transform@17"
+      ],
+      "ranked": [
+        "Transformer/ToTitleCase.cs#Transform@21-29",
+        "Transformer/ToUpperCase.cs#Transform@8-11",
+        "Transformer/ToSentenceCase.cs#Transform@8-22",
+        "Transformer/ToUpperCase.cs#Transform@5-6",
+        "Transformer/ToSentenceCase.cs#Transform@5-6",
+        "Transformer/ToLowerCase.cs#Transform@8-11",
+        "Transformer/ToLowerCase.cs#Transform@5-6",
+        "Transformer/ToTitleCase.cs#Transform@5-6",
+        "Transformer/To.cs#Transform@17",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957"
+      ],
+      "latencyMs": 36.95483299088664
+    },
+    {
+      "id": "ru089",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как создать размер из кибибайтов по двоичной шкале?",
+      "relevant": [
+        "Bytes/ByteSize.cs#FromKibibytes@323"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FromKibibytes@323",
+        "Bytes/ByteSize.cs#FromGibibytes@352-363",
+        "Bytes/ByteSize.cs#FromDecimalKilobytes@411-418",
+        "Bytes/ByteSize.cs#FromKilobytes@317-318",
+        "Bytes/ByteSize.cs#FromTebibytes@368-379",
+        "Bytes/ByteSize.cs#FromMebibytes@336-347",
+        "Bytes/ByteSize.cs#FromPebibytes@401-409",
+        "Bytes/ByteSize.cs#FromDecimalGigabytes@429-436",
+        "Bytes/ByteSize.cs#FromGigabytes@349-350",
+        "Bytes/ByteSize.cs#FromDecimalPetabytes@447-454"
+      ],
+      "latencyMs": 73.84037500014529
+    },
+    {
+      "id": "ru090",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где количество KiB превращают в объект размера?",
+      "relevant": [
+        "Bytes/ByteSize.cs#FromKibibytes@323"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FromKibibytes@323",
+        "Bytes/ByteSize.cs#output@571-571",
+        "Bytes/ByteSize.cs#FromKilobytes@317-318",
+        "Bytes/ByteSize.cs#output@607-607",
+        "Bytes/ByteSize.cs#FromDecimalKilobytes@411-418",
+        "Bytes/ByteSizeExtensions.cs#Kilobytes@152-156",
+        "Bytes/ByteSizeExtensions.cs#Kilobytes@116-120",
+        "Bytes/ByteSizeExtensions.cs#Kilobytes@140-144",
+        "Bytes/ByteSizeExtensions.cs#Kilobytes@134-138",
+        "Bytes/ByteSizeExtensions.cs#Kilobytes@122-126"
+      ],
+      "latencyMs": 212.2857079957612
+    },
+    {
+      "id": "ru091",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как задать размер в десятичных мегабайтах?",
+      "relevant": [
+        "Bytes/ByteSize.cs#FromDecimalMegabytes@426"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FromDecimalMegabytes@426",
+        "Bytes/ByteSize.cs#FromMebibytes@336-347",
+        "Bytes/ByteSize.cs#FromDecimalGigabytes@429-436",
+        "Bytes/ByteSize.cs#FromDecimalKilobytes@411-418",
+        "Bytes/ByteSize.cs#output@601-601",
+        "Bytes/ByteSize.cs#FromDecimalPetabytes@447-454",
+        "Bytes/ByteSize.cs#FromMegabytes@333-334",
+        "Bytes/ByteSizeExtensions.cs#Megabytes@176-180",
+        "Bytes/ByteSizeExtensions.cs#Megabytes@200-204",
+        "Bytes/ByteSize.cs#FromKibibytes@320-331"
+      ],
+      "latencyMs": 65.43950000195764
+    },
+    {
+      "id": "ru092",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где мегабайты SI переводят в байты?",
+      "relevant": [
+        "Bytes/ByteSize.cs#FromDecimalMegabytes@426"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FromDecimalMegabytes@426",
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "Bytes/ByteSize.cs#CompareTo@1239-1239",
+        "Bytes/ByteSize.cs#FromDecimalGigabytes@429-436",
+        "Bytes/ByteSize.cs#FromDecimalPetabytes@447-454",
+        "Bytes/ByteSize.cs#GetUnits@1175-1181",
+        "Bytes/ByteSize.cs#FromDecimalKilobytes@411-418",
+        "Bytes/ByteSize.cs#FromMegabytes@333-334",
+        "Bytes/ByteSize.cs#FromBytesAndBits@311-312",
+        "Bytes/ByteSize.cs#output@601-601"
+      ],
+      "latencyMs": 29.669750001630746
+    },
+    {
+      "id": "ru093",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как безопасно разобрать размер из строки с явным провайдером формата?",
+      "relevant": [
+        "Bytes/ByteSize.cs#TryParse@1320"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FindFormatSentinel@1123-1134",
+        "Bytes/ByteSize.cs#Parse@1829-1839",
+        "Bytes/ByteSize.cs#TryParse@1320",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@804-805",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@754-755",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@1136-1140",
+        "Bytes/ByteSize.cs#ReplaceOrdinalIgnoreCase@1142-1143",
+        "Bytes/ByteSize.cs#has@533-533",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@847-859",
+        "Bytes/ByteSize.cs#ToString@668-669"
+      ],
+      "latencyMs": 33.043124989490025
+    },
+    {
+      "id": "ru094",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где для string учитывают региональный десятичный разделитель и возвращают признак успеха?",
+      "relevant": [
+        "Bytes/ByteSize.cs#TryParse@1320"
+      ],
+      "ranked": [
+        "StringHumanizeExtensions.cs#FromUnderscoreDashSeparatedWords@28-40",
+        "LocalizedMetricScaleWordCatalog.cs#Select@33-45",
+        "Inflections/InflectionEngine.cs#CompareStrings@1054-1060",
+        "Inflections/InflectionEngine.cs#RegionEquals@1019-1052",
+        "StringHumanizeExtensions.cs#FromPascalCase@81-84",
+        "Inflections/InflectionEngine.cs#TrySelectDirectReverseCandidate@481-523",
+        "Inflections/InflectionModels.cs#InflectionRule@248-278",
+        "Inflections/InflectionEngine.cs#TryGetStem@782-839",
+        "StringHumanizeExtensions.cs#Concat@350-351",
+        "Inflections/InflectionBundle.Text.cs#IsWellFormedUtf16@273-291"
+      ],
+      "latencyMs": 87.64675000566058
+    },
+    {
+      "id": "ru095",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как получить скорость передачи из размера и временного интервала?",
+      "relevant": [
+        "Bytes/ByteSizeExtensions.cs#Per@720"
+      ],
+      "ranked": [
+        "Bytes/ByteSizeExtensions.cs#Per@720",
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "TimeSpanHumanizeExtensions.cs#GetNormalCaseTimeAsInteger@872-880",
+        "NumberToTimeSpanExtensions.cs#Milliseconds@43-54",
+        "TimeSpanDehumanizeExtensions.cs#TryReadUnit@132-162",
+        "NumberToTimeSpanExtensions.cs#Milliseconds@16-28",
+        "NumberToTimeSpanExtensions.cs#Milliseconds@30-41",
+        "TimeSpanHumanizeExtensions.cs#SaturateToInt@553-554",
+        "NumberToTimeSpanExtensions.cs#Milliseconds@121-132",
+        "NumberToTimeSpanExtensions.cs#Seconds@134-145"
+      ],
+      "latencyMs": 48.468125009094365
+    },
+    {
+      "id": "ru096",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где объём данных делят на длительность и возвращают ByteRate?",
+      "relevant": [
+        "Bytes/ByteSizeExtensions.cs#Per@720"
+      ],
+      "ranked": [
+        "Bytes/ByteRate.cs#ScaleForExplicitUnitSystem@95-121",
+        "Bytes/ByteRate.cs#ToString@123-127",
+        "Bytes/ByteRate.cs#CompareTo@129-144",
+        "Bytes/ByteRate.cs#Humanize@26-31",
+        "Bytes/ByteRate.cs#GetHashCode@160-162",
+        "Bytes/ByteRate.cs#CompareTo@164-180",
+        "Bytes/ByteSizeExtensions.cs#Per@720",
+        "Bytes/ByteRate.cs#Equals@146-151",
+        "Bytes/ByteRate.cs#Equals@153-158",
+        "Bytes/ByteSize.cs#FromBits@308-309"
+      ],
+      "latencyMs": 23.893374993349425
+    },
+    {
+      "id": "ru097",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как напечатать размер с явным выбором системы единиц?",
+      "relevant": [
+        "Bytes/ByteSizeExtensions.cs#HumanizeWithUnitSystem@485"
+      ],
+      "ranked": [
+        "MetricNumeralExtensions.cs#IsOutOfRange@625-636",
+        "Bytes/ByteSize.cs#FindFormatUnit@1015-1079",
+        "MetricNumeralExtensions.cs#GetUnitText@577-586",
+        "Bytes/ByteSize.cs#ReplaceFormatToken@754-755",
+        "Bytes/ByteSize.cs#GetUnits@1175-1181",
+        "MetricNumeralExtensions.cs#CleanRepresentation@281-298",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@847-859",
+        "Bytes/ByteSize.cs#FindFormatSentinel@1123-1134",
+        "LocalizedMetricScaleWordCatalog.cs#Select@33-45",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@833-845"
+      ],
+      "latencyMs": 22.257291988353245
+    },
+    {
+      "id": "ru098",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где при форматировании ByteSize выбирают двоичные или десятичные приставки?",
+      "relevant": [
+        "Bytes/ByteSizeExtensions.cs#HumanizeWithUnitSystem@485"
+      ],
+      "ranked": [
+        "Bytes/ByteSize.cs#FromBytes@314-315",
+        "Bytes/ByteSizeExtensions.cs#Bytes@98-102",
+        "Bytes/ByteSizeExtensions.cs#Bits@21-25",
+        "Bytes/ByteSizeExtensions.cs#Bits@9-13",
+        "Bytes/ByteSizeExtensions.cs#Bits@33-37",
+        "Bytes/ByteSizeExtensions.cs#Bits@27-31",
+        "Bytes/ByteSizeExtensions.cs#Bits@15-19",
+        "Bytes/ByteSizeExtensions.cs#Bits@39-43",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@765-766",
+        "Bytes/ByteSize.cs#TryGetDisplayedCount@833-845"
+      ],
+      "latencyMs": 33.744291999028064
+    },
+    {
+      "id": "ru099",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Как представить перечисление читаемым списком на выбранном языке?",
+      "relevant": [
+        "CollectionHumanizeExtensions.cs#Humanize@49"
+      ],
+      "ranked": [
+        "Inflections/InflectionUnicodeData.cs#TryGetScript@454-489",
+        "NumberToWordsExtension.cs#TryGetNativeFirstOrdinalWord@126-149",
+        "NumberToWordsExtension.cs#ToWords@272-293",
+        "NumberToWordsExtension.cs#ToOrdinalWords@30-45",
+        "InflectorExtensions.cs#Underscore@345-372",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165",
+        "OrdinalizeExtensions.cs#Ordinalize@235-256",
+        "OrdinalizeExtensions.cs#Ordinalize@170-188",
+        "OrdinalizeExtensions.cs#Ordinalize@48-66",
+        "OrdinalizeExtensions.cs#Ordinalize@21-35"
+      ],
+      "latencyMs": 104.4558340072399
+    },
+    {
+      "id": "ru100",
+      "corpus": "medium",
+      "kind": "ru",
+      "query": "Где для коллекции задаётся культура при формировании текстового перечисления?",
+      "relevant": [
+        "CollectionHumanizeExtensions.cs#Humanize@49"
+      ],
+      "ranked": [
+        "TimeSpanHumanizeExtensions.cs#ConcatenateTimeSpanParts@967-977",
+        "CollectionHumanizeExtensions.cs#Humanize@49",
+        "TimeSpanHumanizeExtensions.cs#HumanizeSinglePart@919-957",
+        "Inflections/LocalizedInflectionCatalog.cs#TrySelectCategory@8-21",
+        "TimeSpanHumanizeExtensions.cs#FormatTimePart@902-917",
+        "CollectionHumanizeExtensions.cs#Humanize@87-116",
+        "Transformer/ToTitleCase.cs#TransformWithRegex@146-165",
+        "TimeSpanHumanizeExtensions.cs#DefaultHumanizeCore@633-672",
+        "CollectionHumanizeExtensions.cs#Humanize@8-29",
+        "HeadingExtensions.cs#FromAbbreviatedHeading@68-82"
+      ],
+      "latencyMs": 373.9627500035567
+    }
+  ],
+  "overall": {
+    "queries": 100,
+    "Hit@1": 0.39,
+    "Hit@3": 0.49,
+    "Hit@5": 0.51,
+    "Hit@10": 0.57,
+    "Recall@1": 0.39,
+    "Recall@3": 0.49,
+    "Recall@5": 0.51,
+    "Recall@10": 0.57,
+    "MRR@10": 0.4456904761904763,
+    "p50Ms": 27.610250006546266,
+    "p95Ms": 362.56412501097657
+  }
+}

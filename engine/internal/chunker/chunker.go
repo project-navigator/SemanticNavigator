@@ -7,6 +7,7 @@ import (
 	"path/filepath"
 	"regexp"
 	"strings"
+	"unicode/utf8"
 )
 
 type CodeChunk struct {
@@ -58,7 +59,7 @@ func (c *LanguageAwareChunker) ChunkFile(filePath string, content []byte) ([]Cod
 var (
 	csNamespaceRegex = regexp.MustCompile(`(?m)^\s*namespace\s+([A-Za-z0-9_.]+)`)
 	csClassRegex     = regexp.MustCompile(`(?m)^\s*(?:(?:public|private|protected|internal|file|static|abstract|sealed|partial)\s+)*(?:class|struct|interface|record)\s+([A-Za-z0-9_]+)`)
-	csMethodRegex    = regexp.MustCompile(`(?m)^\s*(?:\[[^\]]+\]\s*)*(?:(?:public|private|protected|internal|static|async|virtual|override|abstract|sealed)\s+)*(?:[A-Za-z0-9_.,<>\[\]?]+)\s+([A-Za-z0-9_]+)(?:<[^>]+>)?\s*\(`)
+	csMethodRegex    = regexp.MustCompile(`(?m)^\s*(?:\[[^\]]+\]\s*)*(?:(?:public|private|protected|internal|static|async|virtual|override|abstract|sealed|readonly|unsafe|extern|partial|new)\s+)*(?:[A-Za-z0-9_.]+(?:<[^();{}]+>)?[?\[\]]*)\s+([A-Za-z0-9_]+)(?:<[^>]+>)?\s*\(`)
 )
 
 func (c *LanguageAwareChunker) chunkCSharp(filePath string, lines []string) ([]CodeChunk, error) {
@@ -122,14 +123,15 @@ func (c *LanguageAwareChunker) chunkCSharp(filePath string, lines []string) ([]C
 					contextParts = append(contextParts, methodName)
 					contextPath := strings.Join(contextParts, " > ")
 
-					var enrichedContent string
+					declaration := strings.Join(lines[i:endLine], "\n")
+					syntax := strings.Join(masked[i:endLine], "\n")
+					boundary := csharpSignatureEnd(syntax, csMethodRegex.FindStringIndex(line)[1])
+					signature := strings.Join(strings.Fields(declaration[:boundary]), " ")
+					enrichedContent := fmt.Sprintf("// File: %s\n// Context: %s\n// Signature: %s\n", filepath.Base(filePath), contextPath, signature)
 					if docComment != "" {
-						enrichedContent = fmt.Sprintf("// File: %s\n// Context: %s\n// Doc: %s\n%s", filepath.Base(filePath), contextPath, docComment, rawCode)
-					} else {
-						enrichedContent = fmt.Sprintf("// File: %s\n// Context: %s\n%s", filepath.Base(filePath), contextPath, rawCode)
+						enrichedContent += "// Doc: " + docComment + "\n"
 					}
-
-					enrichedContent = EnforceTokenBudget(enrichedContent, 1024)
+					enrichedContent = EnforceTokenBudget(enrichedContent+declaration[boundary:], 1024)
 
 					hash := hashString(filePath + ":" + contextPath + ":" + rawCode)
 
@@ -372,7 +374,7 @@ func extractPrecedingComments(lines []string, methodIdx int) (string, int) {
 			clean := strings.TrimPrefix(trimmed, "///")
 			clean = strings.TrimPrefix(clean, "//")
 			clean = strings.TrimSpace(clean)
-			clean = stripXMLTags(clean)
+
 			if clean != "" {
 				commentLines = append([]string{clean}, commentLines...)
 			}
@@ -391,19 +393,27 @@ func extractPrecedingComments(lines []string, methodIdx int) (string, int) {
 	return strings.Join(commentLines, " "), startLine
 }
 
-func stripXMLTags(s string) string {
-	var b strings.Builder
-	inTag := false
-	for _, r := range s {
-		if r == '<' {
-			inTag = true
-		} else if r == '>' {
-			inTag = false
-		} else if !inTag {
-			b.WriteRune(r)
+// Begin immediately after the method's opening parenthesis. Delimiters inside
+// optional arguments and attributes belong to the signature.
+func csharpSignatureEnd(masked string, start int) int {
+	depth := 1
+	for i := start; i < len(masked); i++ {
+		switch masked[i] {
+		case '(':
+			depth++
+		case ')':
+			depth--
+		case '{', ';':
+			if depth == 0 {
+				return i
+			}
+		case '=':
+			if depth == 0 && strings.HasPrefix(masked[i:], "=>") {
+				return i
+			}
 		}
 	}
-	return strings.TrimSpace(b.String())
+	return len(masked)
 }
 
 // EstimateTokens calculates approximate token count (roughly 3.5 chars per token for code).
@@ -419,6 +429,9 @@ func EnforceTokenBudget(content string, maxTokens int) string {
 
 	maxChars := int(float64(maxTokens) * 3.5)
 	if len(content) > maxChars {
+		for maxChars > 0 && !utf8.RuneStart(content[maxChars]) {
+			maxChars--
+		}
 		return content[:maxChars] + "\n// ... [truncated to fit token budget]"
 	}
 	return content
@@ -509,11 +522,12 @@ func extractCSharpBlock(masked []string, start int) (int, []string) {
 	expression := false
 	for i := start; i < len(masked); i++ {
 		line := masked[i]
-		if !foundBrace && strings.Contains(line, "=>") {
-			expression = true
-		}
-		for _, ch := range line {
+		for pos, ch := range line {
 			switch ch {
+			case '=':
+				if !foundBrace && parens == 0 && strings.HasPrefix(line[pos:], "=>") {
+					expression = true
+				}
 			case '(':
 				parens++
 			case ')':

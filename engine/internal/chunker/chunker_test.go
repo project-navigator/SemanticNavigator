@@ -3,6 +3,7 @@ package chunker
 import (
 	"strings"
 	"testing"
+	"unicode/utf8"
 )
 
 func TestChunker_CSharp(t *testing.T) {
@@ -202,5 +203,45 @@ public class Outer
 	}
 	if chunks[0].ContextPath != "Demo > Outer > Inner > Inside" || chunks[1].ContextPath != "Demo > Outer > Outside" {
 		t.Fatalf("bad scopes: %+v", chunks)
+	}
+}
+
+func TestCSharpHeaderAndLambdaRange(t *testing.T) {
+	code := `namespace Demo;
+class Catalog
+{
+    /// <summary>Подсчитать записи</summary>
+    public static Dictionary<string, int> Count(
+        string category, int limit = 5) { Func<int,int> f = x => x; return new(); }
+    public readonly int Last() => 2;
+}`
+	chunks, err := NewLanguageAwareChunker().ChunkFile("Catalog.cs", []byte(code))
+	if err != nil || len(chunks) != 2 {
+		t.Fatalf("unexpected methods: %+v %v", chunks, err)
+	}
+	first := chunks[0]
+	if first.StartLine != 4 || first.EndLine != 6 || first.ContextPath != "Demo > Catalog > Count" {
+		t.Fatalf("wrong range or context: %+v", first)
+	}
+	for _, part := range []string{"// Signature: public static Dictionary<string, int> Count( string category, int limit = 5)", "<summary>Подсчитать записи</summary>", "return new();"} {
+		if strings.Count(first.Content, part) != 1 {
+			t.Errorf("missing or repeated %q in %s", part, first.Content)
+		}
+	}
+}
+
+func TestLongDocumentationKeepsSignatureAndSource(t *testing.T) {
+	doc := strings.Repeat("Описание. ", 700)
+	source := "namespace Demo;\nclass Report\n{\n    /// <summary>" + doc +
+		"</summary>\n    public int Total(decimal amount) => (int)amount;\n}"
+	chunks, err := NewLanguageAwareChunker().ChunkFile("Report.cs", []byte(source))
+	if err != nil || len(chunks) != 1 {
+		t.Fatalf("chunks=%d err=%v", len(chunks), err)
+	}
+	c := chunks[0]
+	if !strings.Contains(c.Content, "// Signature: public int Total(decimal amount)") ||
+		!strings.Contains(c.Content, "<summary>Описание.") || !utf8.ValidString(c.Content) ||
+		!strings.Contains(c.RawCode, doc) || !strings.HasSuffix(c.RawCode, "=> (int)amount;") {
+		t.Fatal("long XML documentation damaged the signature, UTF-8 or original source")
 	}
 }

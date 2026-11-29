@@ -158,3 +158,41 @@ func TestNetworkAndTimeoutErrors(t *testing.T) {
 		}
 	}
 }
+
+func TestOpenRouterBatchesKeepInputOrder(t *testing.T) {
+	p, err := NewOpenAIProvider(protocol.ProviderConfig{BaseURL: "https://openrouter.ai/api/v1", Model: "openai/text-embedding-3-small"})
+	if err != nil {
+		t.Fatal(err)
+	}
+	batches := []int{}
+	count := 0
+	p.SetTransport(roundTripFunc(func(req *http.Request) *http.Response {
+		var input openAIEmbeddingRequest
+		if err := json.NewDecoder(req.Body).Decode(&input); err != nil {
+			t.Fatal(err)
+		}
+		if req.URL.Path != "/api/v1/embeddings" || input.Model != p.model {
+			t.Fatalf("unexpected provider request")
+		}
+		batches = append(batches, len(input.Input))
+		var data []map[string]any
+		for i := len(input.Input) - 1; i >= 0; i-- {
+			data = append(data, map[string]any{"index": i, "embedding": []float32{float32(count + i + 1)}})
+		}
+		count += len(input.Input)
+		body, err := json.Marshal(map[string]any{"data": data})
+		if err != nil {
+			t.Fatal(err)
+		}
+		return &http.Response{StatusCode: 200, Body: io.NopCloser(bytes.NewReader(body))}
+	}))
+	vectors, err := p.EmbedStrings(context.Background(), make([]string, 65))
+	if err != nil || len(vectors) != 65 || len(batches) != 2 || batches[0] != 64 || batches[1] != 1 {
+		t.Fatalf("batches=%v returned=%d err=%v", batches, len(vectors), err)
+	}
+	for i, v := range vectors {
+		if v[0] != float32(i+1) {
+			t.Fatalf("wrong vector at %d", i)
+		}
+	}
+}

@@ -139,7 +139,7 @@ func (s *Server) handleInitialize(req *protocol.Request) {
 		s.sendResponse(protocol.NewErrorResponse(req.ID, protocol.CodeProviderError, "Failed to initialize embedding provider: "+err.Error(), nil))
 		return
 	}
-	fingerprint := hashBytes([]byte(params.WorkspacePath + "\n" + strings.TrimRight(params.Provider.BaseURL, "/") + "\n" + prov.Model() + "\nchunker-v2"))
+	fingerprint := hashBytes([]byte(params.WorkspacePath + "\n" + strings.TrimRight(params.Provider.BaseURL, "/") + "\n" + prov.Model() + "\nchunker-v3"))
 	if err := store.EnsureFingerprint(fingerprint); err != nil {
 		store.Close()
 		s.storage = nil

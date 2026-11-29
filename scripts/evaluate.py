@@ -22,16 +22,22 @@ ROOT = Path(__file__).resolve().parents[1]
 def metrics(rows):
     if not rows:
         raise ValueError('empty evaluation dataset')
-    hit = reciprocal = recall = 0.0
+    hits = dict.fromkeys((1, 3, 5, 10), 0)
+    recalls = dict.fromkeys((1, 3, 5, 10), 0.0)
+    reciprocal = 0.0
     for row in rows:
         expected = set(row['relevant'])
         if not expected:
             raise ValueError('each query needs relevance labels')
         ranked = row['ranked']
-        hit += bool(expected.intersection(ranked[:5]))
-        recall += len(expected.intersection(ranked[:5])) / len(expected)
+        for k in hits:
+            found = expected.intersection(ranked[:k])
+            hits[k] += bool(found)
+            recalls[k] += len(found) / len(expected)
         reciprocal += next((1 / rank for rank, item in enumerate(ranked[:10], 1) if item in expected), 0)
-    return {'Hit@5': hit / len(rows), 'Recall@5': recall / len(rows), 'MRR@10': reciprocal / len(rows)}
+    return {**{f'Hit@{k}': n / len(rows) for k, n in hits.items()},
+            **{f'Recall@{k}': n / len(rows) for k, n in recalls.items()},
+            'MRR@10': reciprocal / len(rows)}
 
 
 def percentile(values, p):
@@ -137,6 +143,8 @@ def main():
     if args.mock and (args.provider_url or args.model):
         parser.error('--mock cannot be combined with a real provider')
     dataset = json.loads(args.dataset.read_text())
+    if any('corpus' in row for row in dataset):
+        parser.error('multi-corpus datasets use scripts/benchmark.py --humanizer PATH --output FILE')
     if not dataset or len({row['id'] for row in dataset}) != len(dataset):
         parser.error('dataset must be non-empty and contain unique IDs')
     server = None
